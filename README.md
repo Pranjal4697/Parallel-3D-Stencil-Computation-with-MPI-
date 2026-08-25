@@ -134,18 +134,12 @@ u_{\text{new}}(i,j,k)
 =
 \frac{
 u(i,j,k)
-+
-u(i-1,j,k)
-+
-u(i+1,j,k)
-+
-u(i,j-1,k)
-+
-u(i,j+1,k)
-+
-u(i,j,k-1)
-+
-u(i,j,k+1)
++ u(i-1,j,k)
++ u(i+1,j,k)
++ u(i,j-1,k)
++ u(i,j+1,k)
++ u(i,j,k-1)
++ u(i,j,k+1)
 }{
 \text{number of valid values}
 }
